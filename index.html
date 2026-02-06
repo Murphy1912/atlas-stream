@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlas Stream - تجربة المشاهدة الحقيقية</title>
+    <style>
+        :root {
+            --primary-color: #00539C; /* الأزرق الملكي */
+            --accent-color: #FFD700; /* الذهبي */
+            --bg-color: #0f172a; /* خلفية داكنة */
+            --text-color: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* اللوغو */
+        .logo {
+            margin-top: 40px;
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--text-color);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .logo span { color: var(--primary-color); }
+
+        /* العنوان الرئيسي */
+        .hero {
+            padding: 50px 20px;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        .hero h1 .highlight {
+            color: var(--primary-color);
+            border-bottom: 3px solid var(--accent-color);
+        }
+        .hero p {
+            font-size: 1.2rem;
+            color: #cbd5e1;
+            margin-bottom: 30px;
+        }
+
+        /* المميزات */
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 50px;
+        }
+        .feature-card {
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 15px;
+            width: 100%;
+            max-width: 250px;
+            border: 1px solid #334155;
+            transition: transform 0.3s;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-color);
+        }
+        .feature-icon { font-size: 2rem; margin-bottom: 10px; }
+
+        /* زر الواتساب */
+        .cta-button {
+            display: inline-block;
+            background-color: #25D366; /* لون واتساب */
+            color: white;
+            padding: 18px 40px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 50px;
+            text-decoration: none;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            animation: pulse 2s infinite;
+            margin-top: 20px;
+        }
+        .cta-button:hover {
+            background-color: #128C7E;
+            transform: scale(1.05);
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 20px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        /* الفوتر */
+        .footer {
+            margin-top: 50px;
+            padding: 20px;
+            font-size: 0.9rem;
+            color: #64748b;
+            border-top: 1px solid #334155;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo">
+            ATLAS <span>STREAM</span>
+        </div>
+
+        <div class="hero">
+            <h1>تهنى من التقطاع.. وتفرج فالماتشات بجودة <span class="highlight">4K حقيقية!</span></h1>
+            <p>السيرفر رقم 1 في المغرب 🇲🇦 | ثبات عالي وقت المباريات | دعم فني يومي</p>
+            
+            <a href="https://wa.me/+212600465975" class="cta-button">
+                👉 اطلب تجربتك المجانية (WhatsApp)
+            </a>
+            <p style="font-size: 0.9rem; margin-top: 10px; color: #94a3b8;">* تجربة مجانية لمدة 24 ساعة بدون التزام</p>
+        </div>
+
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-icon">⚽</div>
+                <h3>جميع القنوات الرياضية</h3>
+                <p>Bein, Canal+, DAZN بجودة فائقة</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎬</div>
+                <h3>مكتبة أفلام ومسلسلات</h3>
+                <p>Netflix, Shahid, Disney+ متجددة يومياً</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🛡️</div>
+                <h3>ضمان ذهبي</h3>
+                <p>دعم فني سريع واسترجاع للأموال</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 Atlas Stream. All rights reserved.
+        </div>
+    </div>
+
+</body>
+</html>
